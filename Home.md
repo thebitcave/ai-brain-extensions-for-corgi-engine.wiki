@@ -1,4 +1,4 @@
-Welcome to the AIBrain Graph for [Corgi](https://assetstore.unity.com/packages/templates/systems/corgi-engine-2d-2-5d-platformer-26617?aid=1011lHJn) documentation.
+Welcome to the _AIBrain Graph_ for [Corgi](https://assetstore.unity.com/packages/templates/systems/corgi-engine-2d-2-5d-platformer-26617?aid=1011lHJn) documentation.
 
 Here's a list of useful resources to start working with the tool:
 
