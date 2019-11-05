@@ -4,15 +4,15 @@
 
 In _CorgiExtensions > Examples > Tutorial_ you will find a basic scene called _AIBrain_Tutorial_ which is basically the Corgi _RetroAI_ scene with all enemies removed (with the exception of _RetroSwordsman_).
 
-* Open the _Enemies_ group to check the content: you will find the _RestroSwordsman_ prefab and two other gameObjects (stripped out of all AI components).
+1. Open the _Enemies_ group to check the content: you will find the _RestroSwordsman_ prefab and two other gameObjects (stripped out of all AI components).
 
 ## Creating the AI Brain Graph
 
 To start working with the graph, you'll need to create an AI Brain Graph:
 
-* In the Project panel, right-click the mouse button and select _Create > The Bit Cave > AI Brain Graph for Corgi_
-* Rename the newly created asset _RetroSwordman AIBrain_ (or anything you deem appropriate)
-* Double-click on the asset to open the Editor
+1. In the Project panel, right-click the mouse button and select _Create > The Bit Cave > AI Brain Graph for Corgi_
+2. Rename the newly created asset _RetroSwordman AIBrain_ (or anything you deem appropriate)
+3. Double-click on the asset to open the Editor
 
 [[https://github.com/marcosecchi/ai-brain-graph-for-corgi/blob/master/images/tutorial_001.png|alt=empty_graph]]
 
@@ -34,5 +34,18 @@ To create the AI Brain Graph we will need these nodes:
 * Two decisions
 
 ### Creating The States
+
+First of all, let's create the two states:
+
+1. Right click on the AI Brain graph canvas and choose _AI > Brain State_: this will create a state
+2. Right click on the node header and choose _Rename_. Rename the state _Patrol_ and select _Apply_
+3. Repeat the first two steps, creating another node called _Shooting_
+4. On the _Patrol_ node, click the _Set as starting state_ button: this will set the _Patrol_ node as the entry state in Corgi
+
+_Note: each state should have a unique name_
+
+[[https://github.com/marcosecchi/ai-brain-graph-for-corgi/blob/master/images/tutorial_001.png|alt=empty_graph]]
+
+### Adding Transitions
 
 [TBD]
