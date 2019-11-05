@@ -44,7 +44,7 @@ First of all, let's create the two states:
 
 _Note: each state should have a unique name_
 
-[[https://github.com/marcosecchi/ai-brain-graph-for-corgi/blob/master/images/tutorial_001.png|alt=empty_graph]]
+[[https://github.com/marcosecchi/ai-brain-graph-for-corgi/blob/master/images/tutorial_002.png|alt=empty_graph]]
 
 ### Adding Transitions
 
