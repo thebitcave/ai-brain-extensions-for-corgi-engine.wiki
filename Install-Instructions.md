@@ -1,1 +1,11 @@
-[TBD]
+To start using the _AI brain Graph_ for Corgi in your Unity3D project, you will need the following elements added to the _Assets_ folder:
+
+* **Corgi Engine** (by MoreMountains): available on the [Unity Asset Store](https://assetstore.unity.com/packages/templates/systems/corgi-engine-2d-2-5d-platformer-26617?aid=1011lHJn)
+* **xNode** (by Siccity): freely available on [the project page](https://github.com/Siccity/xNode/wiki/Nodes)
+* **AI Brain Graph for Corgi**: freely available on this repository
+
+### Install Instructions
+
+* Install _Corgi Engine_ on your project
+* Copy the _Scripts_ folder downloaded from the _xNode_ repository
+* The _CorgiExtensions_ folder downloaded from this repository
