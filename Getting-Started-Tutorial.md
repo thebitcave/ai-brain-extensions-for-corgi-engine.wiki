@@ -18,4 +18,21 @@ To start working with the graph, you'll need to create an AI Brain Graph:
 
 ## The RetroSwordsman AI Brain Structure
 
+Select the _RetroSwordsman_ prefab in scene and look at the _AI Brain_, AI Actions and AI Decision script: we want to replicate the same structure with the AI Brain Graph:
+
+* The _AI Brain_ has two states: _Patrol_ and _Shooting_
+* While in _Patrol_ the swordsman will perform an _AIActionPatrol_ action
+* While in _Shooting_ the swordsman will perform an _AIActionShoot_ action
+* The swordsman will exit the _Patrol_ state if the target is within range (_AIDecisionDetectTargetRadius_)
+* The swordsman will exit the _Shooting_ state after a while (_AIDecisionTimeInState_)
+
+To create the AI Brain Graph we will need these nodes:
+
+* Two states
+* Two transistions
+* Two actions
+* Two decisions
+
+### Creating The States
+
 [TBD]
