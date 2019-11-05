@@ -8,4 +8,10 @@ In _CorgiExtensions > Examples > Tutorial_ you will find a basic scene called _A
 
 ## Creating the AI Brain Graph
 
-[TBD]
+To start working with the graph, you'll need to create an AI Brain Graph:
+
+* In the Project panel, right-click the mouse button and select _Create > The Bit Cave > AI Brain Graph for Corgi_
+* Rename the newly created asset _RetroSwordman AIBrain_ (or anything you deem appropriate)
+* Double-click on the asset to open the Editor
+
+
