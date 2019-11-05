@@ -49,3 +49,5 @@ _Note: each state should have a unique name_
 ### Adding Transitions
 
 [TBD]
+
+[[https://github.com/marcosecchi/ai-brain-graph-for-corgi/blob/master/images/tutorial_003.png|alt=empty_graph]]
