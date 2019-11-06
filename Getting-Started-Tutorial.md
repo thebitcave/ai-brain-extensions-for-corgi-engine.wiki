@@ -44,7 +44,7 @@ First of all, let's create the two states:
 
 _Note: each state should have a unique name_
 
-[[https://github.com/marcosecchi/ai-brain-graph-for-corgi/blob/master/images/tutorial_002.png|alt=empty_graph]]
+[[https://github.com/marcosecchi/ai-brain-graph-for-corgi/blob/master/images/tutorial_002.png|alt=states]]
 
 ### Adding Transitions
 
@@ -73,6 +73,38 @@ For the _Shooting_ state:
 2. Let the fields to their default values
 3. Connect the _Output_ element to the _Decision_ input of the shooting state _AI Transition_ node
 
-[[https://github.com/marcosecchi/ai-brain-graph-for-corgi/blob/master/images/tutorial_004.png|alt=empty_graph]]
+[[https://github.com/marcosecchi/ai-brain-graph-for-corgi/blob/master/images/tutorial_004.png|alt=decisions]]
+
+### Adding AI Actions
+
+The swordsman has two actions, each one connected with a state: let's add them to the graph.
+
+For the _Patrol_ state:
+
+1. Right click on the graph canvas and select _AI > Action> Patrol_
+2. Check the _Avoid Falling_ value
+3. Set the _Hole Detection Offset_ x value to 1
+4. Connect the _Output_ element to the _Actions_input of the _Patrol_ state node
+
+For the _Shooting_ state:
+
+1. Right click on the graph canvas and select _AI > Action> Shoot_
+2. Check the _Aim At Target_ value
+3. Connect the _Output_ element to the _Actions_input of the _Shooting_ state node
+
+[[https://github.com/marcosecchi/ai-brain-graph-for-corgi/blob/master/images/tutorial_005.png|alt=actions]]
+
+### Connecting Transitions
+
+The last step to complete the brain graph is to connect the transitions _True/False_ states. In this case we only need the _True_ ones:
+
+1. Connect the _True State_ of the patrol _AI Transition_ to the _States in_ input of the _Shooting_ state
+2. Connect the _True State_ of the shooting _AI Transition_ to the _States in_ input of the _Patrol_ state
+
+[[https://github.com/marcosecchi/ai-brain-graph-for-corgi/blob/master/images/tutorial_005.png|alt=transition_connections]]
+
+## Generating the Corgi AI Brain
+
+
 
 
