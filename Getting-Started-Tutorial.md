@@ -58,7 +58,21 @@ Each state has a single transition, so we are going to create two and connect th
 
 ### Adding AI Decisions
 
-The original swordsman has two decisions, each one connected with a state, so let's add them to the graph:
+The original swordsman has two decisions, each one connected with a state, so let's add them to the graph.
 
-1. 
+For the _Patrol_ state:
+
+1. Right click on the graph canvas and select _AI > Decision > Detect Target Radius_
+2. Set the _Radius_ to 4
+3. Set the _Target Layer_ to _Player_
+4. Connect the _Output_ element to the _Decision_ input of the patrol state _AI Transition_ node
+
+For the _Shooting_ state:
+
+1. Right click on the graph canvas and select _AI > Decision > Time In State_
+2. Let the fields to their default values
+3. Connect the _Output_ element to the _Decision_ input of the shooting state _AI Transition_ node
+
+[[https://github.com/marcosecchi/ai-brain-graph-for-corgi/blob/master/images/tutorial_004.png|alt=empty_graph]]
+
 
