@@ -48,6 +48,8 @@ _Note: each state should have a unique name_
 
 ### Adding Transitions
 
-[TBD]
+Each state has a single transition, so we are going to create two and connect them with _Patrol_ and _Shooting_:
+
+*  
 
 [[https://github.com/marcosecchi/ai-brain-graph-for-corgi/blob/master/images/tutorial_003.png|alt=empty_graph]]
