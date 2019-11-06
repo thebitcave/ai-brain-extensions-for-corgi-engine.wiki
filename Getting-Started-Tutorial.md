@@ -101,7 +101,7 @@ The last step to complete the brain graph is to connect the transitions _True/Fa
 1. Connect the _True State_ of the patrol _AI Transition_ to the _States in_ input of the _Shooting_ state
 2. Connect the _True State_ of the shooting _AI Transition_ to the _States in_ input of the _Patrol_ state
 
-[[https://github.com/marcosecchi/ai-brain-graph-for-corgi/blob/master/images/tutorial_005.png|alt=transition_connections]]
+[[https://github.com/marcosecchi/ai-brain-graph-for-corgi/blob/master/images/tutorial_006.png|alt=transition_connections]]
 
 ## Generating the Corgi AI Brain
 
