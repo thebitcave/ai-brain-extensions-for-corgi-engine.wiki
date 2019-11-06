@@ -5,4 +5,5 @@ Here's a list of useful resources to start working with the tool:
 * [Install Instructions](https://github.com/marcosecchi/ai-brain-graph-for-corgi/wiki/Install-Instructions)
 * [Getting Started Tutorial](https://github.com/marcosecchi/ai-brain-graph-for-corgi/wiki/Getting-Started-Tutorial)
 * [Node Reference](https://github.com/marcosecchi/ai-brain-graph-for-corgi/wiki/Node-Reference)
+* [Creating Custom AI Nodes](https://github.com/marcosecchi/ai-brain-graph-for-corgi/wiki/Creating-Custom-AI-Nodes)
 
