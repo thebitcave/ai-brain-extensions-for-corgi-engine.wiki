@@ -42,7 +42,7 @@ To create your own decision nodes, you will have to extend the _AIDecisionNode_ 
 
 As an example, please take a look at the _AIDecisionHitNode_ that corresponds to the _AIDecisionHit_ :
 
-```
+``` csharp
 using UnityEngine;
 using MoreMountains.CorgiEngine;
 using MoreMountains.Tools;
