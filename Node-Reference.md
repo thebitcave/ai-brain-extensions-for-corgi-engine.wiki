@@ -19,11 +19,13 @@ Additionally it has a single output element:
 
 The _Set as starting state_ will set the state as the first one in the Corgi _AI Brain_ states list.
 
+Each state should be given a unique name by right-clicking the header and choosing _Rename_.
+
 [[https://github.com/marcosecchi/ai-brain-graph-for-corgi/blob/master/images/doc_001.png|alt=brain_state_node]]
 
 ## AI Transition Nodes
 
-This node represents a single stransition from a state in the Corgi Engine _AI Brain_: a state can have more than one transition.
+This node represents a single transition from a state in the Corgi Engine _AI Brain_: a state can have more than one transition.
 It comes with two input elements:
 
 * _Decision_: a single _AI Decision Node_ that will let the AI Brain exit from the actual state
@@ -38,8 +40,25 @@ Additionally it has two output elements:
 
 ## AI Action Nodes
 
+Action nodes are a graph representation of _AI Action_ components.
+
+They comes with a single output element that should be connected to the state. This will tell the state itself that this action should be executed.
+
+A node may have some parameters, corresponding with the Corgi _AIAction_ component.
+
+The _Label_ field corresponds to the _AIAction Label_ attribute.
+ 
+* _Decision_: a single _AI Decision Node_ that will let the AI Brain exit from the actual state
 [[https://github.com/marcosecchi/ai-brain-graph-for-corgi/blob/master/images/doc_003.png|alt=action_node]]
 
 ## AI Decision Nodes
+
+Decision nodes are a graph representation of _AI Decision_ components.
+
+They comes with a single output element that should be connected to a state transition. This will define the condition to exit the state.
+
+A node may have some parameters, corresponding with the Corgi _AIDecision_ component.
+
+The _Label_ field corresponds to the _AIDecision Label_ attribute.
 
 [[https://github.com/marcosecchi/ai-brain-graph-for-corgi/blob/master/images/doc_004.png|alt=decision_node]]
