@@ -4,7 +4,7 @@
 
 In _CorgiExtensions > Examples > Tutorial_ you will find a basic scene called _AIBrain_Tutorial_ which is basically the Corgi _RetroAI_ scene with all enemies removed (with the exception of _RetroSwordsman_).
 
-1. Open the _Enemies_ group to check the content: you will find the _RestroSwordsman_ prefab and two other gameObjects (stripped out of all AI components).
+1. Open the _Enemies_ group to check the content: you will find the _RetroSwordsman_ prefab and two other gameObjects (stripped out of all AI components).
 
 ## Creating the AI Brain Graph
 
@@ -50,6 +50,15 @@ _Note: each state should have a unique name_
 
 Each state has a single transition, so we are going to create two and connect them with _Patrol_ and _Shooting_:
 
-*  
+1. Right click on the Graph canvas and select _AI > Transition_: this will add a transition node
+2. Click on the _transitions_ output in _Patrol_ state and drag it to the _Input_ element of the transition node
+3. Repeat the first two steps for the _Shooting_ state
 
 [[https://github.com/marcosecchi/ai-brain-graph-for-corgi/blob/master/images/tutorial_003.png|alt=empty_graph]]
+
+### Adding AI Decisions
+
+The original swordsman has two decisions, each one connected with a state, so let's add them to the graph:
+
+1. 
+
