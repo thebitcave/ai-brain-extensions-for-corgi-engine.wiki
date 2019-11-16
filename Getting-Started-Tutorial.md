@@ -2,7 +2,7 @@
 
 ## The Tutorial Scene
 
-In _CorgiExtensions > Examples > Tutorial_ you will find a basic scene called _AIBrain_Tutorial_ which is basically the Corgi _RetroAI_ scene with all enemies removed (with the exception of _RetroSwordsman_).
+In _TheBitCave > CorgiDemos > Tutorial_ you will find a basic scene called _AIBrain_Tutorial_ which is basically the Corgi _RetroAI_ scene with all enemies removed (with the exception of _RetroSwordsman_).
 
 1. Open the _Enemies_ group to check the content: you will find the _RetroSwordsman_ prefab and two other gameObjects (stripped out of all AI components).
 
