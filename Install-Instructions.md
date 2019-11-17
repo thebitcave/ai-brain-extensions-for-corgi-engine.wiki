@@ -8,4 +8,4 @@ To start using the _AI brain Graph_ for Corgi in your Unity3D project, you will 
 
 * Install the latest version of _Corgi Engine_ on your project
 * Copy the _Scripts_ folder downloaded from the _xNode_ repository (use the latest version)
-* The _CorgiExtensions_ folder downloaded from this repository (you can safely remove the _Examples_ folder if you don't need it)
+* Copy the _TheBitCave_ folder downloaded from this repository (you can safely remove the _CorgiDemos_ folder if you don't need it)
