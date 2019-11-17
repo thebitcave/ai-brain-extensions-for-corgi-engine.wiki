@@ -36,6 +36,8 @@ Additionally it has two output elements:
 * _True State_: a connection to the state that should be activated when the decision is true
 * _False State_: a connection to the state that should be activated when the decision is false
 
+If you wish, you can rename the node by right-clicking the header and choosing _Rename_ but this won't affect the AI generation.
+
 [[https://github.com/marcosecchi/ai-brain-graph-for-corgi/blob/master/images/doc_002.png|alt=transition_node]]
 
 ## AI Action Nodes
@@ -47,6 +49,8 @@ They comes with a single output element that should be connected to the state. T
 A node may have some parameters, corresponding with the Corgi _AIAction_ component.
 
 The _Label_ field corresponds to the _AIAction Label_ attribute.
+
+If you wish, you can rename the node by right-clicking the header and choosing _Rename_ but this won't affect the AI generation.
  
 * _Decision_: a single _AI Decision Node_ that will let the AI Brain exit from the actual state
 [[https://github.com/marcosecchi/ai-brain-graph-for-corgi/blob/master/images/doc_003.png|alt=action_node]]
@@ -60,5 +64,7 @@ They comes with a single output element that should be connected to a state tran
 A node may have some parameters, corresponding with the Corgi _AIDecision_ component.
 
 The _Label_ field corresponds to the _AIDecision Label_ attribute.
+
+If you wish, you can rename the node by right-clicking the header and choosing _Rename_ but this won't affect the AI generation.
 
 [[https://github.com/marcosecchi/ai-brain-graph-for-corgi/blob/master/images/doc_004.png|alt=decision_node]]
