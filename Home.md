@@ -2,8 +2,8 @@ Welcome to the _AIBrain Graph_ for [Corgi Engine](https://assetstore.unity.com/p
 
 Here's a list of useful resources to start working with the tool:
 
-* [Install Instructions](https://github.com/marcosecchi/ai-brain-graph-for-corgi/wiki/Install-Instructions)
-* [Getting Started Tutorial](https://github.com/marcosecchi/ai-brain-graph-for-corgi/wiki/Getting-Started-Tutorial)
-* [Node Reference](https://github.com/marcosecchi/ai-brain-graph-for-corgi/wiki/Node-Reference)
-* [Creating Custom AI Nodes](https://github.com/marcosecchi/ai-brain-graph-for-corgi/wiki/Creating-Custom-AI-Nodes)
+* [Install Instructions](https://github.com/thebitcave/ai-brain-graph-for-corgi/wiki/Install-Instructions)
+* [Getting Started Tutorial](https://github.com/thebitcave/ai-brain-graph-for-corgi/wiki/Getting-Started-Tutorial)
+* [Node Reference](https://github.com/thebitcave/ai-brain-graph-for-corgi/wiki/Node-Reference)
+* [Creating Custom AI Nodes](https://github.com/thebitcave/ai-brain-graph-for-corgi/wiki/Creating-Custom-AI-Nodes)
 
