@@ -50,9 +50,10 @@ A node may have some parameters, corresponding with the Corgi _AIAction_ compone
 
 The _Label_ field corresponds to the _AIAction Label_ attribute.
 
+* _Decision_: a single _AI Decision Node_ that will let the AI Brain exit from the actual state
+
 If you wish, you can rename the node by right-clicking the header and choosing _Rename_ but this won't affect the AI generation.
  
-* _Decision_: a single _AI Decision Node_ that will let the AI Brain exit from the actual state
 [[https://github.com/marcosecchi/ai-brain-graph-for-corgi/blob/master/images/doc_003.png|alt=action_node]]
 
 ## AI Decision Nodes
