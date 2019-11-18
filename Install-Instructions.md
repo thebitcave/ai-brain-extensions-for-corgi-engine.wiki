@@ -5,8 +5,7 @@ To start using the _AI brain Graph_ for Corgi in your Unity3D project, you will 
 3. **AI Brain Graph for MMTools**: freely available on [the project page](https://github.com/thebitcave/ai-brain-graph-for-mmtools)
 4. **AI Brain Graph for Corgi**: freely available on this repository
 
-### Install Instructions
+### Quick Install (UnityPackage)
 
 * Install the latest version of _Corgi Engine_ on your project
-* Copy the _Scripts_ folder downloaded from the _xNode_ repository (use the latest version)
-* Copy the _TheBitCave_ folder downloaded from this repository (you can safely remove the _CorgiDemos_ folder if you don't need it)
+* Download the latest unitypackage versione from the [Releases page](https://github.com/thebitcave/ai-brain-graph-for-corgi/releases) and install it on your project
