@@ -10,7 +10,7 @@ In _TheBitCave > AIBrainGraphForCorgi > CorgiDemos > Tutorial_ you will find a b
 
 To start working with the graph, you'll need to create an AI Brain Graph:
 
-1. In the Project panel, right-click the mouse button and select _Create > The Bit Cave > AI Brain Graph for Corgi_
+1. In the Project panel, right-click the mouse button and select _Create > The Bit Cave > AI Brain Graph_
 2. Rename the newly created asset _RetroSwordman AIBrain_ (or anything you deem appropriate)
 3. Double-click on the asset to open the Editor
 
