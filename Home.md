@@ -1,5 +1,7 @@
 Welcome to the _AIBrain Graph_ for [Corgi Engine](https://assetstore.unity.com/packages/templates/systems/corgi-engine-2d-2-5d-platformer-26617?aid=1011lHJn) documentation.
 
+[[https://github.com/thebitcave/ai-brain-graph-for-corgi-engine/blob/docs/doc-images/tutorial_008.png|alt=ai_brain_puggable]]
+
 Here's a list of useful resources to start working with the tool:
 
 * [Install Instructions](https://github.com/thebitcave/ai-brain-graph-for-corgi/wiki/Install-Instructions)
