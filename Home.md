@@ -4,6 +4,7 @@ Here's a list of useful resources to start working with the tool:
 
 * [Install Instructions](https://github.com/thebitcave/ai-brain-graph-for-corgi/wiki/Install-Instructions)
 * [Getting Started Tutorial](https://github.com/thebitcave/ai-brain-graph-for-corgi/wiki/Getting-Started-Tutorial)
-* [Node Reference](https://github.com/thebitcave/ai-brain-graph-for-corgi/wiki/Node-Reference)
-* [Creating Custom AI Nodes](https://github.com/thebitcave/ai-brain-graph-for-corgi/wiki/Creating-Custom-AI-Nodes)
+* [Node Reference (External Link)](https://github.com/thebitcave/ai-brain-graph-for-mmtools/wiki/Node-Reference)
+* [Creating Custom AI Nodes (External Link)](https://github.com/thebitcave/ai-brain-graph-for-mmtools/wiki/Creating-Custom-AI-Nodes)
+* [Using the AI Brain Debugger (External Link)](https://github.com/thebitcave/ai-brain-graph-for-mmtools/wiki/Using-the-AI-Brain-Debugger)
 
