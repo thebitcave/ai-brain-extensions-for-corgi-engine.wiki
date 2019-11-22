@@ -112,7 +112,7 @@ We are now ready to add the brain graph to a gameObject and generate all the Cor
 The _AI Brain Generator_ component adds a static brain structure to your character, just like you are used to do in Corgi:
 
 1. Enable the _RetroSwordsmanGenerated_ gameObject
-2. Click the _Add Component_ button and select _CorgiExtensions > AI > AI Brain Generator_
+2. Click the _Add Component_ button and select _The Bit Cave > AI > AI Brain Generator_
 3. Drag the _RetroSwordsman AIBrain_ we created above in the _AI Brain Graph_ field
 4. Click the _Generate_ button and you will get the full working Corgi AI system for the RetroSwordsman (try comparing it with the original prefab)
 
@@ -125,7 +125,7 @@ _Note: once you are happy with your brain, you can safely remove the AI Brain Ge
 The _AI Brain Pluggable_ generates all Corgi AI system at runtime from a list of brain graphs:
 
 1. Enable the _RetroSwordsmanPluggable_ gameObject
-2. Click the _Add Component_ button and select _CorgiExtensions > AI > AI Brain Pluggable_
+2. Click the _Add Component_ button and select _The Bit Cave > AI > AI Brain Pluggable_
 3. Drag the _RetroSwordsman AIBrain_ in the _AI Brain Graphs_ field: this is an array of elements, so you can add more than one (one will be chosen randomply at runtime)
 4. Editor _Play_ button and you should see the Corgi AI structure generated
 
